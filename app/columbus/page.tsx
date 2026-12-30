@@ -16,7 +16,8 @@ export const metadata: Metadata = {
   alternates: { canonical: '/columbus' },
   openGraph: { title: TITLE, description: DESC, url: SITE_URL + '/columbus', type: 'website' },
 }
-export const revalidate = 3600
+// Render at request time; explicit HOC fetch revalidation still caches upstream data.
+export const revalidate = 0
 
 export default async function ColumbusPage() {
   const base = await localDirectory()

@@ -1,0 +1,1764 @@
+{
+  "captured": "2026-12-30",
+  "directory": [
+    {
+      "s": "411-gallery",
+      "n": "411 Gallery",
+      "c": "shopping",
+      "u": "gifts",
+      "y": "Art gallery",
+      "a": "411 Sixth Street",
+      "r": "downtown",
+      "p": "",
+      "l": [
+        39.20441,
+        -85.92073
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "📚",
+      "o": 0,
+      "k": 0,
+      "f": 0,
+      "t": []
+    },
+    {
+      "g": 1,
+      "s": "bakers-fine-gifts-and-accessories",
+      "n": "Baker's Fine Gifts and Accessories",
+      "c": "shopping",
+      "u": "gifts",
+      "y": "Gifts, books & art",
+      "a": "433 Washington Street",
+      "r": "downtown",
+      "p": "(812) 372-9635",
+      "l": [
+        39.20324,
+        -85.92095
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "📚",
+      "o": 0,
+      "k": 0,
+      "f": 0,
+      "t": [
+        [
+          1,
+          600,
+          1050
+        ],
+        [
+          2,
+          600,
+          1050
+        ],
+        [
+          3,
+          600,
+          1050
+        ],
+        [
+          4,
+          600,
+          1050
+        ],
+        [
+          5,
+          600,
+          1050
+        ],
+        [
+          6,
+          600,
+          960
+        ]
+      ]
+    },
+    {
+      "s": "the-bicycle-station",
+      "n": "The Bicycle Station",
+      "c": "shopping",
+      "u": "hobbies",
+      "y": "Bicycle shop",
+      "a": "1460 Jackson St",
+      "r": "downtown",
+      "p": "(812) 379-9005",
+      "l": [
+        39.21271,
+        -85.92399
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🎲",
+      "o": 0,
+      "k": 1,
+      "f": 1,
+      "t": [
+        [
+          1,
+          600,
+          1020
+        ],
+        [
+          2,
+          600,
+          1020
+        ],
+        [
+          3,
+          600,
+          1020
+        ],
+        [
+          4,
+          600,
+          1020
+        ],
+        [
+          5,
+          600,
+          960
+        ]
+      ]
+    },
+    {
+      "s": "black-jewell-popcorn",
+      "n": "Black Jewell Popcorn",
+      "c": "coffee-sweets",
+      "u": "coffee-sweets",
+      "y": "Popcorn maker",
+      "a": "417 Washington St",
+      "r": "downtown",
+      "p": "(800) 948-2302",
+      "l": [
+        39.20291,
+        -85.92067
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🍩",
+      "o": 0,
+      "k": 0,
+      "f": 1,
+      "t": [
+        [
+          1,
+          480,
+          1020
+        ],
+        [
+          2,
+          480,
+          1020
+        ],
+        [
+          3,
+          480,
+          1020
+        ],
+        [
+          4,
+          480,
+          1020
+        ],
+        [
+          5,
+          480,
+          1020
+        ]
+      ]
+    },
+    {
+      "g": 1,
+      "s": "bored-games-llc",
+      "n": "Bored Games! LLC",
+      "c": "shopping",
+      "u": "hobbies",
+      "y": "Sports, games & hobbies",
+      "a": "1540 Central Avenue",
+      "r": "central-avenue",
+      "p": "(812) 560-9001",
+      "l": [
+        39.21378,
+        -85.90449
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🎲",
+      "o": 0,
+      "k": 0,
+      "f": 0,
+      "t": [
+        [
+          0,
+          720,
+          1080
+        ],
+        [
+          2,
+          840,
+          1260
+        ],
+        [
+          3,
+          840,
+          1260
+        ],
+        [
+          4,
+          840,
+          1260
+        ],
+        [
+          5,
+          840,
+          1260
+        ],
+        [
+          6,
+          660,
+          1260
+        ]
+      ]
+    },
+    {
+      "s": "the-castle-games",
+      "n": "The Castle Games",
+      "c": "shopping",
+      "u": "hobbies",
+      "y": "Game store",
+      "a": "2191 State St",
+      "r": "east-columbus",
+      "p": "(812) 927-6127",
+      "l": [
+        39.19512,
+        -85.89928
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🎲",
+      "o": 0,
+      "k": 0,
+      "f": 1,
+      "t": [
+        [
+          0,
+          780,
+          1200
+        ],
+        [
+          1,
+          780,
+          1200
+        ],
+        [
+          2,
+          780,
+          1260
+        ],
+        [
+          3,
+          780,
+          1260
+        ],
+        [
+          4,
+          780,
+          1260
+        ],
+        [
+          5,
+          660,
+          1260
+        ],
+        [
+          6,
+          660,
+          1260
+        ]
+      ]
+    },
+    {
+      "s": "columbus-cycling-and-fitness",
+      "n": "Columbus Cycling & Fitness",
+      "c": "shopping",
+      "u": "hobbies",
+      "y": "Bicycle shop",
+      "a": "833 16th St",
+      "r": "columbus-central",
+      "p": "(812) 372-7486",
+      "l": [
+        39.21427,
+        -85.91559
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🎲",
+      "o": 0,
+      "k": 0,
+      "f": 1,
+      "t": [
+        [
+          1,
+          540,
+          1080
+        ],
+        [
+          2,
+          540,
+          1080
+        ],
+        [
+          3,
+          540,
+          1080
+        ],
+        [
+          4,
+          540,
+          1080
+        ],
+        [
+          5,
+          540,
+          1080
+        ],
+        [
+          6,
+          540,
+          1020
+        ]
+      ]
+    },
+    {
+      "s": "columbus-visitors-center-gift-shop",
+      "n": "Columbus Visitors Center Gift Shop",
+      "c": "shopping",
+      "u": "gifts",
+      "y": "Design gift shop",
+      "a": "506 Fifth Street",
+      "r": "downtown",
+      "p": "(812) 378-2622",
+      "l": [
+        39.20376,
+        -85.9195
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "📚",
+      "o": 0,
+      "k": 1,
+      "f": 0,
+      "t": [
+        [
+          1,
+          600,
+          1020
+        ],
+        [
+          2,
+          600,
+          1020
+        ],
+        [
+          3,
+          600,
+          1020
+        ],
+        [
+          4,
+          600,
+          1020
+        ],
+        [
+          5,
+          600,
+          1020
+        ],
+        [
+          6,
+          600,
+          1020
+        ]
+      ]
+    },
+    {
+      "s": "cookie-paradise-llc",
+      "n": "Cookie Paradise LLC",
+      "c": "coffee-sweets",
+      "u": "coffee-sweets",
+      "y": "Cookies",
+      "a": "3950 25th St",
+      "r": "25th-street",
+      "p": "(812) 508-9675",
+      "l": [
+        39.22386,
+        -85.87712
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🍩",
+      "o": 0,
+      "k": 0,
+      "f": 1,
+      "t": [
+        [
+          2,
+          600,
+          1080
+        ],
+        [
+          3,
+          600,
+          1080
+        ],
+        [
+          4,
+          600,
+          1080
+        ],
+        [
+          5,
+          600,
+          1080
+        ],
+        [
+          6,
+          600,
+          1200
+        ]
+      ],
+      "xc": [
+        [
+          "events",
+          "events"
+        ]
+      ],
+      "m": 1
+    },
+    {
+      "s": "copper-creek-coatings-and-farm-toys",
+      "n": "Copper Creek Coatings & Farm Toys",
+      "c": "shopping",
+      "u": "hobbies",
+      "y": "Farm toys & coatings",
+      "a": "3095 Williamsburg Way",
+      "r": "northside",
+      "p": "(812) 552-3535",
+      "l": [
+        39.22374,
+        -85.87644
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🎲",
+      "o": 0,
+      "k": 0,
+      "f": 0,
+      "t": [
+        [
+          4,
+          660,
+          1080
+        ],
+        [
+          5,
+          660,
+          1080
+        ],
+        [
+          6,
+          660,
+          1080
+        ]
+      ]
+    },
+    {
+      "s": "craft-and-bounce-with-us",
+      "n": "Craft and Bounce With Us",
+      "c": "kids",
+      "u": "childcare",
+      "y": "Party & play space",
+      "a": "2696 State St",
+      "r": "east-columbus",
+      "p": "(812) 344-0431",
+      "l": [
+        39.19329,
+        -85.89324
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🧸",
+      "o": 0,
+      "k": 0,
+      "f": 0
+    },
+    {
+      "s": "dorothys-playhouse",
+      "n": "Dorothy's Playhouse",
+      "c": "kids",
+      "u": "childcare",
+      "y": "Kids play cafe",
+      "a": "3136 N. National Rd",
+      "r": "national-road",
+      "p": "(812) 657-3021",
+      "l": [
+        39.22897,
+        -85.90665
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🧸",
+      "o": 0,
+      "k": 0,
+      "f": 1,
+      "t": [
+        [
+          0,
+          540,
+          1050
+        ],
+        [
+          2,
+          540,
+          1140
+        ],
+        [
+          3,
+          540,
+          1140
+        ],
+        [
+          4,
+          540,
+          1140
+        ],
+        [
+          5,
+          540,
+          1140
+        ],
+        [
+          6,
+          540,
+          1050
+        ]
+      ]
+    },
+    {
+      "s": "granny-beas",
+      "n": "Granny Bea's",
+      "c": "shopping",
+      "u": "hobbies",
+      "y": "Video games & collectibles",
+      "a": "6103 South Jonesville Road",
+      "r": "business-parks",
+      "p": "(812) 372-4621",
+      "l": [
+        39.14458,
+        -85.9134
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🎲",
+      "o": 0,
+      "k": 0,
+      "f": 0,
+      "t": [
+        [
+          2,
+          720,
+          1080
+        ],
+        [
+          4,
+          720,
+          1080
+        ],
+        [
+          5,
+          720,
+          1080
+        ],
+        [
+          6,
+          720,
+          1080
+        ]
+      ]
+    },
+    {
+      "g": 1,
+      "s": "hidden-treasures-finders-keepers",
+      "n": "Hidden Treasures Finders Keepers",
+      "c": "shopping",
+      "u": "antiques",
+      "y": "Antiques, thrift & resale",
+      "a": "2610 25th Street",
+      "r": "25th-street",
+      "p": "(812) 344-4341",
+      "l": [
+        39.22377,
+        -85.89413
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🪑",
+      "o": 0,
+      "k": 0,
+      "f": 0,
+      "t": [
+        [
+          0,
+          720,
+          1080
+        ],
+        [
+          1,
+          600,
+          1080
+        ],
+        [
+          2,
+          600,
+          1080
+        ],
+        [
+          3,
+          600,
+          1080
+        ],
+        [
+          4,
+          600,
+          1080
+        ],
+        [
+          5,
+          540,
+          1200
+        ],
+        [
+          6,
+          540,
+          1200
+        ]
+      ]
+    },
+    {
+      "g": 1,
+      "s": "koveners-korner-ice-cream",
+      "n": "Kovener's Korner Ice Cream",
+      "c": "coffee-sweets",
+      "u": "coffee-sweets",
+      "y": "Coffee, Bakeries & Sweets",
+      "a": "3501 Central Ave.",
+      "r": "central-avenue",
+      "p": "(812) 900-4049",
+      "l": [
+        39.2379,
+        -85.90371
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🍩",
+      "o": 0,
+      "k": 0,
+      "f": 0,
+      "t": [
+        [
+          0,
+          720,
+          1260
+        ],
+        [
+          1,
+          720,
+          1260
+        ],
+        [
+          2,
+          720,
+          1260
+        ],
+        [
+          3,
+          720,
+          1260
+        ],
+        [
+          4,
+          720,
+          1260
+        ],
+        [
+          5,
+          720,
+          1260
+        ],
+        [
+          6,
+          720,
+          1260
+        ]
+      ]
+    },
+    {
+      "g": 1,
+      "s": "miss-pollys-music-class",
+      "n": "Miss Polly's Music Class",
+      "c": "kids",
+      "u": "lessons",
+      "y": "Dance, music & lessons",
+      "a": "3136 N. National Rd (at Dorothy's Playhouse)",
+      "r": "national-road",
+      "p": "(217) 371-4530",
+      "l": null,
+      "d": 0,
+      "h": 0,
+      "e": "🎵",
+      "o": 0,
+      "k": 0,
+      "f": 0
+    },
+    {
+      "s": "miss-rachels-neat-treats",
+      "n": "Miss Rachel's Neat Treats",
+      "c": "coffee-sweets",
+      "u": "coffee-sweets",
+      "y": "Ice cream shop",
+      "a": "1444 Sycamore St",
+      "r": "columbus-central",
+      "p": "(812) 374-8494",
+      "l": [
+        39.213,
+        -85.917
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🍩",
+      "o": 0,
+      "k": 0,
+      "f": 0
+    },
+    {
+      "g": 1,
+      "s": "sew-crazy",
+      "n": "Sew Crazy",
+      "c": "shopping",
+      "u": "hobbies",
+      "y": "Sports, games & hobbies",
+      "a": "5520 25th Street",
+      "r": "25th-street",
+      "p": "(812) 418-8200",
+      "l": [
+        39.22413,
+        -85.86067
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🎲",
+      "o": 0,
+      "k": 0,
+      "f": 0,
+      "t": [
+        [
+          3,
+          600,
+          1020
+        ],
+        [
+          4,
+          600,
+          1020
+        ],
+        [
+          5,
+          600,
+          1020
+        ],
+        [
+          6,
+          600,
+          900
+        ]
+      ]
+    },
+    {
+      "g": 1,
+      "s": "sew-vivid-designs",
+      "n": "Sew Vivid Designs",
+      "c": "shopping",
+      "u": "hobbies",
+      "y": "Sports, games & hobbies",
+      "a": "6775 Inwood Dr",
+      "r": "business-parks",
+      "p": "(812) 669-7000",
+      "l": [
+        39.13828,
+        -85.95097
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🎲",
+      "o": 0,
+      "k": 0,
+      "f": 1,
+      "t": [
+        [
+          1,
+          540,
+          720
+        ],
+        [
+          1,
+          780,
+          990
+        ],
+        [
+          2,
+          540,
+          720
+        ],
+        [
+          2,
+          780,
+          990
+        ],
+        [
+          3,
+          540,
+          720
+        ],
+        [
+          3,
+          780,
+          990
+        ],
+        [
+          4,
+          540,
+          720
+        ],
+        [
+          4,
+          780,
+          990
+        ],
+        [
+          5,
+          540,
+          720
+        ],
+        [
+          5,
+          780,
+          990
+        ]
+      ]
+    },
+    {
+      "g": 1,
+      "s": "shabby-sheep-and-ewe",
+      "n": "Shabby Sheep and Ewe",
+      "c": "shopping",
+      "u": "hobbies",
+      "y": "Sports, games & hobbies",
+      "a": "1113 16th Street",
+      "r": "columbus-central",
+      "p": "(812) 372-9276",
+      "l": [
+        39.21455,
+        -85.91235
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🎲",
+      "o": 0,
+      "k": 0,
+      "f": 1,
+      "t": [
+        [
+          2,
+          720,
+          1020
+        ],
+        [
+          3,
+          720,
+          1020
+        ],
+        [
+          4,
+          720,
+          1140
+        ],
+        [
+          5,
+          720,
+          1020
+        ]
+      ]
+    },
+    {
+      "g": 1,
+      "s": "smallz-ice-cream",
+      "n": "Smallz Ice Cream",
+      "c": "coffee-sweets",
+      "u": "coffee-sweets",
+      "y": "Coffee, Bakeries & Sweets",
+      "a": "1635 North National Road",
+      "r": "national-road",
+      "p": "(812) 390-9768",
+      "l": [
+        39.21637,
+        -85.88262
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🍩",
+      "o": 0,
+      "k": 0,
+      "f": 0,
+      "t": [
+        [
+          0,
+          720,
+          1200
+        ],
+        [
+          2,
+          720,
+          1260
+        ],
+        [
+          3,
+          720,
+          1260
+        ],
+        [
+          4,
+          720,
+          1260
+        ],
+        [
+          5,
+          720,
+          1260
+        ],
+        [
+          6,
+          720,
+          1260
+        ]
+      ]
+    },
+    {
+      "s": "sugar-bayers-cookie-co",
+      "n": "Sugar Bayer's Cookie Co",
+      "c": "coffee-sweets",
+      "u": "coffee-sweets",
+      "y": "Cookies",
+      "a": "1109 16th Street",
+      "r": "columbus-central",
+      "p": "(812) 552-5359",
+      "l": [
+        39.21453,
+        -85.91244
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🍩",
+      "o": 0,
+      "k": 0,
+      "f": 1,
+      "t": [
+        [
+          2,
+          600,
+          960
+        ],
+        [
+          3,
+          600,
+          1200
+        ],
+        [
+          5,
+          660,
+          1020
+        ],
+        [
+          6,
+          600,
+          1200
+        ]
+      ]
+    },
+    {
+      "s": "tom-picketts-music-center",
+      "n": "Tom Pickett's Music Center",
+      "c": "shopping",
+      "u": "hobbies",
+      "y": "Music store",
+      "a": "2422 N National Rd",
+      "r": "national-road",
+      "p": "(812) 372-6700",
+      "l": [
+        39.222,
+        -85.891
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🎲",
+      "o": 0,
+      "k": 0,
+      "f": 0,
+      "t": [
+        [
+          1,
+          600,
+          1200
+        ],
+        [
+          2,
+          600,
+          1200
+        ],
+        [
+          3,
+          600,
+          1200
+        ],
+        [
+          4,
+          600,
+          1200
+        ],
+        [
+          5,
+          600,
+          1200
+        ],
+        [
+          6,
+          600,
+          960
+        ]
+      ]
+    },
+    {
+      "s": "tribal-blend-cat-cafe",
+      "n": "Tribal Blend Cat Cafe",
+      "c": "coffee-sweets",
+      "u": "coffee-sweets",
+      "y": "Cat cafe & coffee",
+      "a": "4190 W Jonathan Moore Pike",
+      "r": "west-hill",
+      "p": "(812) 603-2097",
+      "l": [
+        39.201,
+        -85.971
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🍩",
+      "o": 0,
+      "k": 1,
+      "f": 1,
+      "t": [
+        [
+          0,
+          480,
+          1200
+        ],
+        [
+          2,
+          600,
+          1080
+        ],
+        [
+          3,
+          600,
+          1080
+        ],
+        [
+          4,
+          480,
+          1200
+        ],
+        [
+          5,
+          480,
+          1200
+        ],
+        [
+          6,
+          480,
+          1200
+        ]
+      ],
+      "m": 1
+    },
+    {
+      "g": 1,
+      "s": "viewpoint-books",
+      "n": "Viewpoint Books",
+      "c": "shopping",
+      "u": "gifts",
+      "y": "Gifts, books & art",
+      "a": "548 Washington Street",
+      "r": "downtown",
+      "p": "(812) 376-0778",
+      "l": [
+        39.20457,
+        -85.92133
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "📚",
+      "o": 0,
+      "k": 0,
+      "f": 0,
+      "t": [
+        [
+          1,
+          600,
+          1020
+        ],
+        [
+          2,
+          600,
+          1200
+        ],
+        [
+          3,
+          600,
+          1020
+        ],
+        [
+          4,
+          600,
+          1200
+        ],
+        [
+          5,
+          600,
+          1020
+        ],
+        [
+          6,
+          600,
+          1020
+        ]
+      ]
+    },
+    {
+      "g": 1,
+      "s": "viewpoint-books-chapter-two",
+      "n": "Viewpoint Books Chapter Two",
+      "c": "shopping",
+      "u": "gifts",
+      "y": "Gifts, books & art",
+      "a": "425 Washington St",
+      "r": "downtown",
+      "p": "(812) 376-0778",
+      "l": [
+        39.20312,
+        -85.92086
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "📚",
+      "o": 0,
+      "k": 0,
+      "f": 0,
+      "t": [
+        [
+          1,
+          660,
+          1020
+        ],
+        [
+          2,
+          660,
+          1200
+        ],
+        [
+          3,
+          660,
+          1020
+        ],
+        [
+          4,
+          660,
+          1200
+        ],
+        [
+          5,
+          660,
+          1020
+        ],
+        [
+          6,
+          660,
+          1020
+        ]
+      ]
+    },
+    {
+      "s": "wild-wisdom",
+      "n": "Wild Wisdom",
+      "c": "shopping",
+      "u": "gifts",
+      "y": "Gift shop",
+      "a": "903 Washington Street",
+      "r": "north-washington",
+      "p": "(812) 580-4674",
+      "l": [
+        39.20769,
+        -85.9212
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "📚",
+      "o": 0,
+      "k": 0,
+      "f": 1,
+      "t": [
+        [
+          2,
+          720,
+          1080
+        ],
+        [
+          3,
+          660,
+          1080
+        ],
+        [
+          4,
+          660,
+          1080
+        ],
+        [
+          5,
+          720,
+          1020
+        ],
+        [
+          6,
+          720,
+          960
+        ]
+      ]
+    },
+    {
+      "s": "winnie-mochi-donut",
+      "n": "Winnie Mochi Donut",
+      "c": "coffee-sweets",
+      "u": "coffee-sweets",
+      "y": "Mochi donuts",
+      "a": "710 Creekview Dr",
+      "r": "northside",
+      "p": "(812) 418-8324",
+      "l": [
+        39.206,
+        -85.884
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🍩",
+      "o": 1,
+      "k": 0,
+      "f": 0,
+      "t": [
+        [
+          0,
+          600,
+          1200
+        ],
+        [
+          1,
+          570,
+          1230
+        ],
+        [
+          2,
+          570,
+          1230
+        ],
+        [
+          3,
+          570,
+          1230
+        ],
+        [
+          4,
+          570,
+          1230
+        ],
+        [
+          5,
+          570,
+          1230
+        ],
+        [
+          6,
+          570,
+          1230
+        ]
+      ]
+    },
+    {
+      "g": 1,
+      "s": "yoyo-boba-teahouse",
+      "n": "YoYo Boba Teahouse",
+      "c": "coffee-sweets",
+      "u": "coffee-sweets",
+      "y": "Coffee, Bakeries & Sweets",
+      "a": "3988 25th Street",
+      "r": "25th-street",
+      "p": "(812) 657-3236",
+      "l": [
+        39.22468,
+        -85.87639
+      ],
+      "d": 0,
+      "h": 0,
+      "e": "🍩",
+      "o": 0,
+      "k": 0,
+      "f": 0,
+      "t": [
+        [
+          0,
+          705,
+          1200
+        ],
+        [
+          2,
+          705,
+          1230
+        ],
+        [
+          3,
+          705,
+          1230
+        ],
+        [
+          4,
+          705,
+          1230
+        ],
+        [
+          5,
+          705,
+          1230
+        ],
+        [
+          6,
+          705,
+          1230
+        ]
+      ]
+    },
+    {
+      "g": 1,
+      "s": "zaharakos-ice-cream-parlor",
+      "n": "Zaharakos Ice Cream Parlor",
+      "c": "coffee-sweets",
+      "u": "coffee-sweets",
+      "y": "Coffee, Bakeries & Treats",
+      "a": "329 Washington Street",
+      "r": "downtown",
+      "p": "(812) 378-1900",
+      "l": [
+        39.202,
+        -85.921
+      ],
+      "d": 0,
+      "h": 1,
+      "e": "🍩",
+      "o": 0,
+      "k": 1,
+      "f": 0,
+      "t": [
+        [
+          0,
+          660,
+          1200
+        ],
+        [
+          3,
+          660,
+          1200
+        ],
+        [
+          4,
+          660,
+          1200
+        ],
+        [
+          5,
+          660,
+          1260
+        ],
+        [
+          6,
+          660,
+          1260
+        ]
+      ],
+      "q": 1
+    }
+  ],
+  "merchants": [
+    {
+      "s": "411-gallery",
+      "actions": [
+        {
+          "kind": "website",
+          "href": "https://www.artsincolumbus.org/411"
+        }
+      ],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "bakers-fine-gifts-and-accessories",
+      "actions": [
+        {
+          "kind": "website",
+          "href": "http://www.bakersfinegifts.com/"
+        }
+      ],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "the-bicycle-station",
+      "actions": [
+        {
+          "kind": "book",
+          "href": "https://calendly.com/jesse-thebicyclestation?utm_source=heartofcolumbus&utm_medium=referral&utm_campaign=book"
+        },
+        {
+          "kind": "website",
+          "href": "https://www.thebicyclestation.com/"
+        }
+      ],
+      "catalog": true,
+      "snapshot": true
+    },
+    {
+      "s": "black-jewell-popcorn",
+      "actions": [
+        {
+          "kind": "website",
+          "href": "http://www.blackjewell.com/"
+        }
+      ],
+      "catalog": true,
+      "snapshot": false
+    },
+    {
+      "s": "bored-games-llc",
+      "actions": [],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "the-castle-games",
+      "actions": [
+        {
+          "kind": "website",
+          "href": "http://castlegameshoppe.com/"
+        }
+      ],
+      "catalog": true,
+      "snapshot": true
+    },
+    {
+      "s": "columbus-cycling-and-fitness",
+      "actions": [
+        {
+          "kind": "shop",
+          "href": "https://www.columbus-cycling.com/"
+        }
+      ],
+      "catalog": true,
+      "snapshot": true
+    },
+    {
+      "s": "columbus-visitors-center-gift-shop",
+      "actions": [
+        {
+          "kind": "book",
+          "href": "https://fareharbor.com/embeds/book/columbusin/items/calendar/?utm_source=heartofcolumbus&utm_medium=referral&utm_campaign=book"
+        },
+        {
+          "kind": "website",
+          "href": "https://columbus.in.us/"
+        }
+      ],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "cookie-paradise-llc",
+      "actions": [
+        {
+          "kind": "website",
+          "href": "https://www.cookieparadise.co/collections/all"
+        }
+      ],
+      "catalog": true,
+      "snapshot": true
+    },
+    {
+      "s": "copper-creek-coatings-and-farm-toys",
+      "actions": [
+        {
+          "kind": "website",
+          "href": "https://www.coppercreekfarmtoys.com/"
+        }
+      ],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "craft-and-bounce-with-us",
+      "actions": [
+        {
+          "kind": "website",
+          "href": "http://www.craftandbounce.com/"
+        }
+      ],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "dorothys-playhouse",
+      "actions": [
+        {
+          "kind": "shop",
+          "href": "https://dorothys-playhouse.square.site/s/order?utm_source=heartofcolumbus&utm_medium=referral&utm_campaign=shop#most-popular"
+        },
+        {
+          "kind": "website",
+          "href": "http://www.dorothysplayhouse.com/"
+        },
+        {
+          "kind": "gift",
+          "href": "https://app.squareup.com/gift/ML2X9GQ8WK610/order?utm_source=heartofcolumbus&utm_medium=referral&utm_campaign=gift"
+        }
+      ],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "granny-beas",
+      "actions": [],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "hidden-treasures-finders-keepers",
+      "actions": [
+        {
+          "kind": "website",
+          "href": "https://www.hiddentreasuresfinderskeepers.com/"
+        }
+      ],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "koveners-korner-ice-cream",
+      "actions": [
+        {
+          "kind": "website",
+          "href": "https://www.kovenerskorner.com/"
+        }
+      ],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "miss-pollys-music-class",
+      "actions": [],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "miss-rachels-neat-treats",
+      "actions": [
+        {
+          "kind": "website",
+          "href": "http://www.neat-treats.com/"
+        }
+      ],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "sew-crazy",
+      "actions": [
+        {
+          "kind": "website",
+          "href": "http://www.sewcrazycolumbus.com/"
+        }
+      ],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "sew-vivid-designs",
+      "actions": [
+        {
+          "kind": "website",
+          "href": "http://sewvividdesigns.com/"
+        }
+      ],
+      "catalog": true,
+      "snapshot": true
+    },
+    {
+      "s": "shabby-sheep-and-ewe",
+      "actions": [
+        {
+          "kind": "shop",
+          "href": "https://my-site-102122-109801.square.site/?utm_source=heartofcolumbus&utm_medium=referral&utm_campaign=shop"
+        },
+        {
+          "kind": "website",
+          "href": "https://shabbysheepandewe.com/"
+        }
+      ],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "smallz-ice-cream",
+      "actions": [],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "sugar-bayers-cookie-co",
+      "actions": [
+        {
+          "kind": "shop",
+          "href": "https://www.sugarbayerscookie.com/shop?utm_source=heartofcolumbus&utm_medium=referral&utm_campaign=shop"
+        },
+        {
+          "kind": "website",
+          "href": "http://www.sugarbayerscookie.com/"
+        }
+      ],
+      "catalog": true,
+      "snapshot": true
+    },
+    {
+      "s": "tom-picketts-music-center",
+      "actions": [
+        {
+          "kind": "website",
+          "href": "http://www.tompicketts.com/"
+        }
+      ],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "tribal-blend-cat-cafe",
+      "actions": [
+        {
+          "kind": "book",
+          "href": "https://columbuscat.cafe/reserve-your-spot/?utm_source=heartofcolumbus&utm_medium=referral&utm_campaign=book"
+        },
+        {
+          "kind": "website",
+          "href": "http://columbuscat.cafe/"
+        }
+      ],
+      "catalog": true,
+      "snapshot": true
+    },
+    {
+      "s": "viewpoint-books",
+      "actions": [
+        {
+          "kind": "website",
+          "href": "http://www.viewpointbooks.com/"
+        }
+      ],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "viewpoint-books-chapter-two",
+      "actions": [
+        {
+          "kind": "website",
+          "href": "http://viewpointbooks.com/"
+        }
+      ],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "wild-wisdom",
+      "actions": [
+        {
+          "kind": "website",
+          "href": "http://www.wildwisdomstore.com/"
+        }
+      ],
+      "catalog": false,
+      "snapshot": true
+    },
+    {
+      "s": "winnie-mochi-donut",
+      "actions": [
+        {
+          "kind": "order",
+          "href": "https://order.mealkeyway.com/customer/release/index?mid=2f52707144647a4f714d5571766f664b4a46655651773d3d&utm_source=heartofcolumbus&utm_medium=referral&utm_campaign=order"
+        },
+        {
+          "kind": "website",
+          "href": "https://www.winniemochi-columbus.com/"
+        }
+      ],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "yoyo-boba-teahouse",
+      "actions": [],
+      "catalog": false,
+      "snapshot": false
+    },
+    {
+      "s": "zaharakos-ice-cream-parlor",
+      "actions": [
+        {
+          "kind": "book",
+          "href": "https://www.zaharakos.com/reservations.html?utm_source=heartofcolumbus&utm_medium=referral&utm_campaign=book"
+        },
+        {
+          "kind": "website",
+          "href": "https://www.zaharakos.com/"
+        },
+        {
+          "kind": "gift",
+          "href": "https://www.zaharakos.com/zaharakosgiftcard.html?utm_source=heartofcolumbus&utm_medium=referral&utm_campaign=gift"
+        }
+      ],
+      "catalog": false,
+      "snapshot": false
+    }
+  ]
+}

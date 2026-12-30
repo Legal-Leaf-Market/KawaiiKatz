@@ -1,4 +1,5 @@
 import 'server-only'
+import columbusFallback from './columbus-fallback.json'
 import { HOC_ORIGIN, HOC_DIRECTORY, hocListing, localShelves, type LocalPlace, isColumbusSlug } from './columbus'
 import { isAdultApparelByText } from './adult-apparel'
 import { kidVerdict } from './kid-safe'
@@ -40,12 +41,12 @@ export function merchantActions(html: string, slug: string): MerchantAction[] {
   })
 }
 export async function localDirectory() {
-  let data: unknown = []
+  let data: unknown = null
   try {
     const res = await fetch(HOC_DIRECTORY, { next: { revalidate: 3600 }, signal: AbortSignal.timeout(8000) })
-    if (res.ok) data = await res.json()
+    if (res.ok) { const parsed = await res.json(); if (Array.isArray(parsed) && parsed.length) data = parsed }
   } catch {}
-  return localShelves(data)
+  return localShelves(data ?? columbusFallback.directory)
 }
 
 export async function merchantInfo(place: LocalPlace): Promise<LocalMerchant> {
@@ -60,7 +61,9 @@ export async function merchantInfo(place: LocalPlace): Promise<LocalMerchant> {
         catalog: curatedCatalog(place.s) && !!grid, snapshot: /\bdata-snap="/.test(grid) }
     }
   } catch {}
-  return { ...place, actions: [], catalog: false, snapshot: false }
+  // A transient network failure must not turn a previously verified HOC merchant into an empty shop.
+  const prior = columbusFallback.merchants.find(p => p.s === place.s)
+  return prior ? { ...place, actions: prior.actions.filter(a => ACTIONS.has(a.kind as ActionKind)) as MerchantAction[], catalog: prior.catalog, snapshot: prior.snapshot } : { ...place, actions: [], catalog: false, snapshot: false }
 }
 
 type HVariant = { id: string; title: string; price: number; available: boolean; add?: string }

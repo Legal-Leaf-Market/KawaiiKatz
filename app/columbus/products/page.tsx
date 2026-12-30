@@ -10,7 +10,8 @@ export const metadata: Metadata = {
   title, description, alternates: { canonical: '/columbus/products' },
   openGraph: { title, description, url: SITE_URL + '/columbus/products' },
 }
-export const revalidate = 3600
+// Do not freeze a missing build-time HOC response into a static storefront.
+export const revalidate = 0
 
 export default async function ProductsPage() {
   const base = await localDirectory()
