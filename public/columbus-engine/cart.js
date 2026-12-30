@@ -286,7 +286,7 @@
     }, { rootMargin: '900px 0px' });
     io.observe(el);
   }
-  $$('[data-shop]').forEach(function (box) { whenNear(box, function () { loadShop(box); }); });
+  $$('[data-shop]').forEach(function (box) { if ('discover' in box.dataset) loadShop(box); else whenNear(box, function () { loadShop(box); }); });
   function loadShop(box) {
     var slug = box.dataset.shop, name = box.dataset.name, limit = Number(box.dataset.limit || 48);
     var full = 'fullCatalog' in box.dataset;
@@ -300,22 +300,22 @@
     var live = function () { return fetch('/api/columbus/shop?slug=' + encodeURIComponent(slug) + (full ? '' : '&top=' + limit)).then(function (r) { return r.json(); }); };
     var src = 'live' in box.dataset ? live().catch(function () { return { ok: false }; }).then(function (d) { return d.ok || !box.dataset.snap ? d : snap(); }) : snap();
     src.then(function (d) {
-      if (!d.ok) { box.innerHTML = '<p class="muted">' + esc(d.error || 'Their store did not answer.') + '</p>'; return; }
+      if (!d.ok) { box.dataset.catalogState = 'unavailable'; box.innerHTML = '<p class="muted">' + esc(d.error || 'Their store did not answer.') + '</p>'; return; }
       var store = { slug: slug, name: name, platform: d.platform, origin: d.origin, address: box.dataset.address || '', hours: hours };
       // Pristine and in stock only (owner's rule): a product that is sold out or
       // has no photo in the shop's own catalog stays off the grid. The link
       // below still reaches every item on the shop's own site. The server
       // applies the same rule for ?top; filtering again keeps an older cached
       // answer (the whole catalog) right.
-      var items = d.items.filter(function (i) { return i.available && i.image; }); if (!items.length) { box.innerHTML = '<p class="muted">No pictured family picks available right now. Use the merchant links below.</p>'; return; }
+      var items = d.items.filter(function (i) { return i.available && i.image; }); if (!items.length) { box.dataset.catalogState = 'unavailable'; box.innerHTML = '<p class="muted">No pictured family picks available right now. Use the merchant links below.</p>'; return; }
       var stockN = d.stock != null ? d.stock : d.items.filter(function (i) { return i.available; }).length;
       var picturedN = d.pictured != null ? d.pictured : items.length;
       var unseen = stockN - picturedN;
       var shown = full ? items.length : limit;
-      box.innerHTML = '<p class="shop-count">' + stockN + ' pictured picks at ' + esc(name) + '’s own store</p>' + (d.saved ? '<p class="snap-note">Saved from their website on ' + esc(new Date(d.saved + 'T12:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric' })) + '. Their site has the final word on price and stock.</p>' : '') + (full && items.length ? '<div class="focus-filter focus-product-filter"><label class="focus-field"><span>Search products</span><input type="search" data-product-filter placeholder="Search this product list"></label><label class="focus-field"><span>Sort products</span><select data-product-sort><option value="">Best match</option><option value="low">Price low to high</option><option value="high">Price high to low</option><option value="az">A to Z</option></select></label></div><p class="focus-count" role="status" data-product-count></p>' : '') + '<div class="prod-grid">' + items.slice(0, shown).map(function (it, idx) {
+      box.innerHTML = '<p class="shop-count">' + stockN + ' pictured picks at ' + esc(name) + '’s own store</p>' + (d.saved ? '<p class="snap-note">Saved from their website on ' + esc(new Date(d.saved + 'T12:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric' })) + '. Their site has the final word on price and stock.</p>' : '') + (full && !('discover' in box.dataset) && items.length ? '<div class="focus-filter focus-product-filter"><label class="focus-field"><span>Search products</span><input type="search" data-product-filter placeholder="Search this product list"></label><label class="focus-field"><span>Sort products</span><select data-product-sort><option value="">Best match</option><option value="low">Price low to high</option><option value="high">Price high to low</option><option value="az">A to Z</option></select></label></div><p class="focus-count" role="status" data-product-count></p>' : '') + '<div class="prod-grid">' + items.slice(0, shown).map(function (it, idx) {
         var fl = firstLive(it);
-        return '<article class="prod"><img src="' + esc(it.image) + '" alt="" loading="lazy">' +
-          '<div class="prod-b"><a href="' + esc(it.url) + '" target="_blank" rel="noopener" class="prod-t">' + esc(it.title) + '</a><p class="prod-p">' + money(it.price) + '</p>' +
+        return '<article class="prod" data-product-price="' + Number(it.variants[fl].price) + '"><img src="' + esc(it.image) + '" alt="" loading="lazy">' +
+          '<div class="prod-b"><a href="' + esc(it.url) + '" target="_blank" rel="noopener" class="prod-t">' + esc(it.title) + '</a><p class="prod-p">' + money(it.variants[fl].price) + '</p>' +
           (it.variants.length > 1 ? '<select data-v="' + idx + '" aria-label="Option">' + it.variants.map(function (v, vi) { return '<option value="' + vi + '"' + (v.available ? (vi === fl ? ' selected' : '') : ' disabled') + '>' + esc(v.title || 'Option ' + (vi + 1)) + (v.available ? '' : ' (sold out)') + ' · ' + money(v.price) + '</option>'; }).join('') + '</select>' : '') +
           // A variable product whose options we could not read is chosen on
           // their site: an add link without the options adds nothing there.
@@ -358,6 +358,8 @@
         sort.addEventListener('change', searchProducts);
         searchProducts();
       }
+      box.addEventListener('change', function (e) { var sel = e.target.closest('[data-v]'); if (!sel) return; var item = items[Number(sel.dataset.v)], variant = item.variants[Number(sel.value)], card = sel.closest('.prod'); if (!variant || !card) return; card.dataset.productPrice = variant.price; $('.prod-p', card).textContent = money(variant.price); });
+      box.dataset.catalogState = 'ready';
       box.addEventListener('click', function (e) {
         var b = e.target.closest('[data-add]');
         if (!b) return;
@@ -367,7 +369,7 @@
         b.textContent = 'Added ✓';
         setTimeout(function () { b.textContent = label; }, 1400);
       });
-    }).catch(function () { box.innerHTML = '<p class="muted">Their store did not answer. Try their website.</p>'; });
+    }).catch(function () { box.dataset.catalogState = 'unavailable'; box.innerHTML = '<p class="muted">Their store did not answer. Try their website.</p>'; });
   }
 
   // ---------- A restaurant's saved menu (/b/<slug>/#menu) ----------

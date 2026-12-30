@@ -15,17 +15,17 @@ export function MerchantActions({ place, compact = false }: { place: LocalMercha
   </div>
 }
 
-export function CatalogGrid({ place, full = false }: { place: LocalMerchant; full?: boolean }) {
+export function CatalogGrid({ place, full = false, discover = false }: { place: LocalMerchant; full?: boolean; discover?: boolean }) {
   return <div className="local-grid" data-shop={place.s} data-name={place.n}
     data-address={place.a} data-hours={JSON.stringify(place.t || null)}
-    data-live="" data-limit="6" {...(full ? { 'data-full-catalog': '' } : {})}>
+    data-live="" data-catalog-state="loading" data-limit="6" {...(discover ? { 'data-discover': '' } : {})} {...(full ? { 'data-full-catalog': '' } : {})}>
     <p className="muted py-5" role="status">Loading local products from Heart of Columbus…</p>
   </div>
 }
 
 export function MerchantCard({ place }: { place: LocalMerchant }) {
   return <article className="merchant-card bg-white border-2 border-[#f0dce7] rounded-[20px] p-5 flex flex-col gap-1.5 min-w-0"
-    data-local-merchant data-search={(place.n + ' ' + place.y + ' ' + place.a).toLowerCase()}>
+    data-local-merchant data-modes={[place.catalog || place.actions.some(a => a.kind === 'shop' || a.kind === 'order') ? 'shop' : '', place.actions.some(a => a.kind === 'book') ? 'book' : '', place.actions.some(a => a.kind === 'gift') ? 'gift' : '', !place.catalog && !place.actions.some(a => a.kind !== 'website') ? 'visit' : ''].join(' ')} data-search={(place.n + ' ' + place.y + ' ' + place.a).toLowerCase()}>
     <p className="text-sm font-bold text-[#786a7c]">{place.y}</p>
     <h3 className="font-display font-extrabold text-[22px] leading-tight">{place.n}</h3>
     <p className="text-base mb-1">{place.a}, Columbus</p>

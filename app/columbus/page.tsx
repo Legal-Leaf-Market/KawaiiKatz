@@ -35,19 +35,31 @@ export default async function ColumbusPage() {
           <p className="font-display text-[23px] sm:text-[29px] font-bold mt-2">Little finds. Big hometown love.</p>
           <p className="text-base sm:text-lg leading-relaxed max-w-[65ch] mt-2">Shop real local gifts, games, treats and family experiences. Fill one local cart, then check out directly with the shop.</p>
           <div className="flex flex-wrap gap-2 mt-4">
-            <a href="#shop" className="local-action local-primary">Shop local products</a>
+            <a href="/columbus/products" className="local-action local-primary">Shop all gifts</a>
+            <a href="#shop" className="local-action">Browse shelves</a>
             <a href="#shops" className="local-action">Find a local shop ({places.length})</a>
           </div>
         </div>
         <div aria-hidden="true" className="hidden sm:flex items-end -space-x-2 shrink-0"><CatMark size={120} className="-rotate-6 drop-shadow-lg" /><PandaMark size={115} className="rotate-6 drop-shadow-lg" /></div>
       </section>
 
+      <section className="local-discovery mt-5">
+        <form action="/columbus/products" className="local-home-search">
+          <label htmlFor="gift-search" className="font-display font-extrabold text-2xl">What are you shopping for?</label>
+          <div className="flex gap-2 flex-wrap sm:flex-nowrap"><input id="gift-search" className="local-search-input" name="find" type="search" placeholder="Search games, treats, gifts and shops" /><button className="local-action local-primary" type="submit">Find local gifts</button></div>
+          <div className="flex gap-2 flex-wrap"><a href="/columbus/products?budget=10" className="local-action">Under $10</a><a href="/columbus/products?budget=25" className="local-action">Under $25</a><a href="/columbus/products?budget=50" className="local-action">Under $50</a><a href="/columbus#experiences" className="local-action">Give an experience</a></div>
+        </form>
+        <div className="local-interest-tiles">
+          {shelves.map(s => <a key={s.id} href={'#' + s.id} style={{ backgroundColor: s.color }} className="local-interest"><span aria-hidden="true">{s.symbol}</span><strong>{s.title}</strong><small>{s.places.length} local places</small></a>)}
+        </div>
+      </section>
       {live.length > 0 && <section id="shop" className="mt-8 scroll-mt-28">
         <div className="flex flex-wrap items-end justify-between gap-2">
           <div>
             <h2 className="font-display font-extrabold text-3xl sm:text-4xl">Shop the local shelves</h2>
             <p className="mt-1 max-w-[75ch] text-base text-[#685b6a]">Explore a family-oriented selection of real, pictured products from HOC catalogs. Prices and inventory come from the shops themselves.</p>
           </div>
+          <a href="/columbus/products" className="local-action local-primary">Search all products</a>
         </div>
         <nav className="flex flex-wrap gap-2 mt-4" aria-label="Product shelves">
           {live.map(p => <a key={p.s} href={'#shop-' + p.s} className="local-action">{p.n}</a>)}
@@ -61,6 +73,8 @@ export default async function ColumbusPage() {
           <p className="mt-1 text-base">Find more gifts, direct web stores, booking links, gift cards and in-person stops.</p>
           <label className="block mt-4 text-sm font-bold" htmlFor="local-search">Find a business</label>
           <input id="local-search" data-local-search type="search" placeholder="Shop name, interest or street" className="rounded-full border-2 border-[#c7b7eb] bg-white mt-1 py-3 px-4 w-full sm:max-w-lg outline-none focus:border-[#8b69c8]" />
+          <label className="block mt-3 text-sm font-bold" htmlFor="local-mode">How do you want to shop?</label>
+          <select id="local-mode" data-local-mode className="local-search-input max-w-lg"><option value="">All shopping options</option><option value="shop">Shop or order online</option><option value="gift">Gift cards</option><option value="book">Book an outing</option><option value="visit">Visit in person</option></select>
           <p data-local-search-status className="text-sm font-bold mt-2" role="status">{places.length} local places</p>
         </div>
         <nav aria-label="Browse by interest" className="flex flex-wrap gap-2 my-5">
