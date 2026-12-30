@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from 'next'
-import { Baloo_2, Quicksand } from 'next/font/google'
 import './globals.css'
 import { StoreProvider } from '@/lib/store'
 import { SISTER_SITES, SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SITE_TITLE, SITE_URL } from '@/lib/site'
@@ -9,18 +8,6 @@ import PinterestPageVisit from '@/components/PinterestPageVisit'
 import PinterestTag from '@/components/PinterestTag'
 import SiteEvents from '@/components/SiteEvents'
 import { Analytics } from '@vercel/analytics/next'
-
-const _baloo = Baloo_2({
-  subsets: ['latin'],
-  weight: ['500', '600', '700', '800'],
-  variable: '--font-display',
-})
-
-const _quicksand = Quicksand({
-  subsets: ['latin'],
-  weight: ['500', '600', '700'],
-  variable: '--font-sans',
-})
 
 export const metadata: Metadata = {
   // metadataBase makes every relative URL below resolve absolutely. Without it
@@ -102,7 +89,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${_baloo.variable} ${_quicksand.variable} bg-[#fffaf0]`}>
+    <html lang="en" className="bg-[#fffaf0]">
       <head>
         {/*
           impact.com publisher site verification. Everything else in this file

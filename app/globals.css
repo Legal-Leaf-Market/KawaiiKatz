@@ -1,5 +1,26 @@
 @import 'tailwindcss';
 
+/* Open Font License variable Latin fonts, served locally to avoid a
+   network-dependent next/font/google build. Original typefaces preserved. */
+@font-face {
+  font-family: 'Baloo 2';
+  src: url('/fonts/baloo-2.woff2') format('woff2');
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Quicksand';
+  src: url('/fonts/quicksand.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+:root {
+  --font-sans: 'Quicksand', 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'Baloo 2', 'Quicksand', system-ui, sans-serif;
+}
+
 @theme inline {
   --font-sans: 'Quicksand', 'Segoe UI', system-ui, sans-serif;
   --font-display: 'Baloo 2', cursive;

@@ -54,6 +54,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly' as const,
       priority: 0.8,
     },
+    {
+      url: `${SITE_URL}/columbus`,
+      changeFrequency: 'weekly' as const,
+      priority: 0.8,
+    },
+    {
+      url: `${SITE_URL}/columbus/products`,
+      changeFrequency: 'daily' as const,
+      priority: 0.8,
+    },
     // Articles. Listed for the same reason the guides are: they compete with no
     // vendor because no vendor wrote them, and they are the only pages here
     // that answer a question rather than list stock.
